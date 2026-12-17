@@ -37,6 +37,25 @@ $$(".lang-switch button").forEach(function(b){
 applyLang(lang);
 window.NirmanLang=function(){return lang};
 
+
+/* ---------- hero slider ---------- */
+(function(){
+  var slides=$$("[data-hero-slider] .slide"), dots=$$(".hero-dots button");
+  if(slides.length<2) return;
+  var i=0, timer=null;
+  var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function show(n){
+    i=(n+slides.length)%slides.length;
+    slides.forEach(function(sl,k){ sl.classList.toggle("active",k===i); });
+    dots.forEach(function(d,k){ d.classList.toggle("active",k===i); });
+  }
+  function play(){ if(reduced) return; stop(); timer=setInterval(function(){show(i+1)},5500); }
+  function stop(){ if(timer) clearInterval(timer); timer=null; }
+  dots.forEach(function(d){ d.addEventListener("click",function(){ show(parseInt(d.getAttribute("data-slide"),10)); play(); }); });
+  document.addEventListener("visibilitychange",function(){ document.hidden?stop():play(); });
+  play();
+})();
+
 /* ---------- header / progress / to-top ---------- */
 var header=$("header.site"), progress=$("#progress"), toTop=$(".to-top");
 function onScroll(){

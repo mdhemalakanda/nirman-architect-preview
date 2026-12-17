@@ -3,8 +3,8 @@
   "short_name": "Nirman",
   "start_url": "/nirman-architect-preview/",
   "display": "standalone",
-  "background_color": "#14243A",
-  "theme_color": "#14243A",
+  "background_color": "#f7f4ee",
+  "theme_color": "#1c1e21",
   "icons": [
     {
       "src": "/nirman-architect-preview/assets/images/icon-192.png",
