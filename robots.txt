@@ -1,0 +1,4 @@
+# PREVIEW BUILD — do not index. At launch set PREVIEW=False in tools/build.py
+# and regenerate; production robots.txt allows all and points to the sitemap.
+User-agent: *
+Disallow: /
