@@ -1,0 +1,40 @@
+/	Home
+/about/	About Us
+/founder/	Founder — MD Imran Shaikh Akash
+/team/	Our Team
+/services/	Our Services
+/services/architectural-design/	Architectural Design
+/services/structural-engineering/	Structural Engineering
+/services/interior-design/	Interior Design
+/services/3d-visualization/	3D Visualization
+/services/turnkey-construction/	Turnkey Construction
+/services/soil-testing/	Soil Testing
+/services/digital-survey/	Digital Survey
+/services/boq-preparation/	BOQ Preparation
+/services/project-management/	Project Management
+/projects/	Projects
+/projects/gulshan-01-showroom-interior/	Gulshan-01 Showroom Interior
+/projects/duplex-concept-design/	Duplex House Concept Design
+/projects/apartment-facade-concept/	Apartment Building Facade Concept
+/projects/mosque-concept-design/	Mosque Concept Design
+/projects/office-interior-render/	Office Interior Render
+/projects/residential-interior-render/	Residential Living Room Interior Render
+/projects/commercial-facade-concept/	Commercial Building Concept Design
+/process/	Our Process
+/blog/	Blog & Guides
+/blog/architectural-design-process/	Understanding the Architectural Design Process
+/blog/structural-engineering-matters/	Why Structural Engineering Matters
+/blog/functional-interior-planning/	Planning a Functional Interior
+/blog/3d-visualization-role/	The Role of 3D Visualization in Building Design
+/blog/turnkey-construction/	What Is Turnkey Construction?
+/blog/soil-testing-before-construction/	Why Soil Testing Matters Before Construction
+/blog/understanding-boq/	Understanding BOQ in Construction
+/blog/digital-survey-project-planning/	The Importance of Digital Survey and Project Planning
+/contact/	Contact Us
+/consultation/	Project Inquiry
+/appointment/	Appointment Request
+/careers/	Careers
+/downloads/	Downloads
+/privacy-policy/	Privacy Policy
+/terms/	Terms & Conditions
+/404.html	Page Not Found

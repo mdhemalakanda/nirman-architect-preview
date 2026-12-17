@@ -1,0 +1,16 @@
+/* Animation helpers: clip reveal, parallax targets, page fade.
+   Transform/opacity only. Reduced-motion handled at the end. */
+html.js .clip-reveal{clip-path:inset(0 0 100% 0)}
+html.js .clip-reveal.done{clip-path:inset(0 0 0 0);transition:clip-path 1.2s cubic-bezier(.65,0,.25,1)}
+[data-parallax]{will-change:transform}
+body{animation:pageIn .6s ease both}
+@keyframes pageIn{from{opacity:0}to{opacity:1}}
+.proj,.brow{transition:opacity .45s,transform .45s}
+.proj.fadeout,.brow.fadeout{opacity:0;transform:translateY(14px)}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+  html.js .reveal{opacity:1!important}
+  html.js .clip-reveal{clip-path:none}
+  .badge-rot{animation:none}
+}
